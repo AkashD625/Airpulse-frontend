@@ -1,0 +1,23 @@
+Frontend Run 
+npx react-native run-android
+---->Reload in meteor terminal
+
+
+
+Backend Run 
+npm start
+
+
+backend old hoisted - https://backend-airpulse.onrender.com
+backend new hoisted - https://airpulse-backend-wsse.onrender.com
+backend new1 hoisted - https://backend-pulsetech-1.onrender.com
+
+
+
+
+Apk release
+step 1 - npx react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
+
+step2 - cd android
+        gradlew assembleDebug
+        adb install -r app/build/outputs/apk/debug/app-debug.apk
